@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread</title>
+    <script>
+
+        // spread digunakan untuk memisahkan nilai pada array/object
+        const users = ["Ucup", "Budi"];
+        const newUsers = [...users, "Bambang", "Rizki"];
+        console.log(newUsers);
+
+        // Tanpa operator spread parameters:
+        const user = {
+        nama: 'Ucup',
+        umur: 18,
+        }
+
+        const newUser = {
+        name:user.nama,
+        major: user.umur,
+        gender: 'laki-laki',
+        Jurusan: 'PPL'
+        };
+
+        console.log(newUser);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

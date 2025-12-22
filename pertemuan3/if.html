@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kemerdekaan Indonesia</title>
+</head>
+<body>
+    <script>
+
+        const nama = prompt("Masukkan Nama Kamu");
+        const tahun = prompt("Tahun berapa Indonesia merdeka");
+
+
+        if (tahun > 1945) {
+         //   alert(nama +", Kamu benar!");
+        alert("Tahun terlewat");
+        } else if (tahun < 1945) {
+        // alert(nama + ", Kamu salah");
+        alert("Tahun terlalu awal");
+        } else if (tahun == 1945) {
+          alert(nama + ", Kamu benar!");
+        } else {
+        alert("Input tidak valid!");
+        }
+
+        </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 1</title>
+    <script>
+        function hitungLuasLingkaran(r) {
+    return (Math.PI * r * r).toFixed(2);
+    }
+
+    function hitungKelilingLingkaran(r) {
+    return (2 * Math.PI * r).toFixed(2);
+    }
+
+    function hitungPersegiPanjang(p, l) {
+    return (p * l).toFixed(2);
+    }
+
+    function hitungKelilingPersegiPanjang(p, l) {
+    return (2 * (p + l)).toFixed(2);
+    }
+
+    function cetakHasil() {
+    let r = 7;
+    let p = 10;
+    let l = 5;
+
+    console.log("Luas Lingkaran:", hitungLuasLingkaran(r));
+    console.log("Keliling Lingkaran:", hitungKelilingLingkaran(r));
+    console.log("Luas Persegi Panjang:", hitungPersegiPanjang(p, l));
+    console.log("Keliling Persegi Panjang:", hitungKelilingPersegiPanjang(p, l));
+    }
+
+    cetakHasil();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest</title>
+    <script>
+        const arrValue = ["satu", "dua", "tiga"];
+
+        // rest untuk menggabungkan item
+        const [x, ...y] = arrValue; // ini rumus rest didalam kurung siku [] ada titik tiga ... diakhiri = arrVale
+        console.log(x);
+        console.log(y);
+        
+        const person = {
+            name: "Ucup",
+            age: 18,
+            gender: "Laki-laki",
+        };
+
+        let { name, ...lainnya } = person;
+            console.log(name);
+            console.log(lainnya);
+
+    </script>
+</head>
+<body></body>
+</html>

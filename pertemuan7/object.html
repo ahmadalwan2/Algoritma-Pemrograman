@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+    <script>
+
+        // 1. Membuat object menggunakan Object()
+        const o = Object();
+        o.nilai = 99;
+
+        const car = new Object({
+
+            merk: "Lamborghini",
+            warna: "merah",
+        })
+
+        console.log(o);
+        console.log(car);
+
+        //  2. Membuat object mwnggunakan {}
+        const person = {
+            name: "Ucup",
+            age: "18",
+            hobby: ["Memancing", "Ngoding"],
+            address: {
+                street: "Jl. Mandor Basar No.54",
+                city: "Depok",
+            },
+            jalan: function () {
+                console.log(`${this.name} berjalan`);
+            },
+            berhenti: function () {
+                console.log(`${this.name} berhenti jangan lanjutt`);            
+            },
+        };
+
+            const mobil = {
+            merk: "Toyota",
+            model: "Camry",
+            tahun: 2022,
+            mesin: {
+                kapasitas: "2000cc",
+                tipe: "bensin",
+            },
+                kendarai: () => {
+                    console.log(`Mobil ${this.merk} ${this.model} ${this.tahun} sedang dikendarai`);;;;;
+                },
+            };
+
+            for (const key in mobil); {
+                console.log(`${key}: ${mobil[key]}`);
+            };
+
+            console.log(person.name); // Mengakses properti object dengan titik
+            console.log(person.address.street); // Tambahkan address jika mau menampilkan (Jl. Mandor Basar No.54)
+            console.log(person.address.city); // Tambahkan address lagi kalau mau menampilkan (Depok)
+            console.log(person.hobby[0]); // Kalau mau menampikan (memancing) maka gunakan [0]; / siku 0
+            
+            for (let i = 0; i < person.hobby.length; i++) {
+                console.log(person.hobby[i]);
+            }
+            
+            
+            console.log(person["age"]); //Mengakses properti object dengan braket
+    </script>
+</head>
+<body></body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher Oder Function</title>
+    <script>
+        // function kerjakanTugas(mata_kuliah, selesai) {
+        //     console.log(`Mulai mengerjakan tugas ${mata_kuliah}`);
+        //     selesai();
+        // }
+
+        // const selesai = () => {
+        //     alert("Selesai mengerjakan tugas");
+        //     };
+             
+        //     kerjakanTugas("Algortima Pemrograman", selesai);
+
+        // cari angka >= 3, kemudian simpan ke array baru bernama newAngka
+        // const newAngka = [];
+
+        // for (let i = 0; i < angka.length; i++) {
+        // if (angka[i] >= 3) {
+        //   newAngka.push(angka[i]);
+        //   console.log(angka[i]);
+        // }
+        // }
+        // console.log(newAngka);
+        const angka = [-1, 8, 9, 1, 4, -5, -4, 3, 2, 9];
+
+        // 1. snake case = new_angka
+        // 2. camel case = newAngka
+
+        // 
+        // dengan filter order function filter
+        const newAngka = angka.filter(function(a) {
+            return a >= 3;
+        });
+            console.log(newAngka);
+
+            const newAngka2 = newAngka.map(function (a) {
+            return a * 2;
+            });
+            console.log(newAngka2);
+
+        // accumulator = tempat menyimpan nilai sementara
+        // menjumlahkan semua array yang sudah difilter dan dikali 2
+            const newAngka3 = newAngka2.reduce(function(accumulator, currentValue) {
+            return accumulator + currentValue;
+            });
+            console.log(newAngka3);
+
+            function tambah(...numbers) {
+            return numbers.reduce((total, current) => total + current);
+            }
+
+            console.log(tambah(1, 2, 3, 4,5));
+            
+            // Chaining
+            const numbers = [4, -5, 8, 3, 7, 9, -8, 5, -1, 6];
+            // cari angka 5 >= 5
+            // kemudian kalikan 3
+            // jumlahkan
+            const hasil = numbers 
+                .filter((a) => a >= 5)
+                .map((a) => a * 3)
+                .reduce((acc, curr) => acc + curr);
+            console.log(hasil);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

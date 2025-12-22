@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 1</title>
+    <script>
+
+// TODO 1 : buat promise beserta parameternya
+    const film = (() => {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+        resolve("Downloading...");
+        }, 2000);
+    });
+    })
+    // TODO 2 : berikan hasil jika Promise ditepati dengan waktu 2 detik
+    const sutradara = new Promise((resolve, reject) => {
+        setTimeout(() => {
+        resolve([
+      {
+        judul: "5 Menara",
+        sutradara: "Agus",
+        pemeran: "Ucup, Bambang",
+        },
+    ]);
+        }, 2000);
+    });
+
+    // TODO 3 : buat promise beserta parameternya
+    const musik = new Promise((resolve, reject) => {
+    // TODO 4 : berikan hasil jika Promise ditepati dengan waktu 5 detik
+        setTimeout(() => {
+        resolve([
+      {
+        penyanyi: "Agus",
+        pembuat: "Budi",
+        judul: "Do Re Mi",
+      },
+    ]);
+        },  5000);
+    });
+
+    const main = () => {
+    // TODO 5: consuming Promise
+    async function main() {
+        console.log("Tunggu, lagi ambil data...");
+        
+        const dataFilm =  (await film) ;
+        console.log("Film:", dataFilm);
+        
+        const dataMusic = (await music);
+        console.log("Musik:", dataMusic);
+    }
+    };
+
+    main();
+
+</script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructing Object</title>
+    <script>
+
+        const person = {
+            name: "Ucup",
+            age: 18,
+            gender: "Laki-laki",
+        };
+
+        // Tanpa destruting ES6
+        // let name = person name;
+        // let age = person age;
+        // let gemder = person.gender;
+        let name = person.name;
+        let age = person.age;
+        let gender = person.gender;
+
+        // Dengan destructing ES6
+        // let {name, age person} = person;
+
+        // destructing assigment
+        // Jika ingin menggunakan variable yang berbeda:
+        let { name: nama1, age: umur2, gender: jk } = person;
+        console.log(nama1);
+        console.log(umur2);
+        console.log(jk);
+         
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

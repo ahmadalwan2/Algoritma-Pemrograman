@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 1</title>
+    <script>
+        // Nested object Mahasantri
+const Mahasantri = {
+  mahasantri1: {
+    nama: "Ahmad",
+    nim: "101",
+    jurusan: "Informatika",
+    matkul: "Pemrograman",
+    nilai: 85,
+    tampilkanStatus: function () {
+      return `${this.nama} (${this.nim}) - ${this.jurusan}, Matkul: ${this.matkul}, Nilai: ${this.nilai} → ${
+        this.nilai >= 70 ? "LULUS" : "TIDAK LULUS"
+      }`;
+    }
+  },
+
+  mahasantri2: {
+    nama: "Budi",
+    nim: "102",
+    jurusan: "Sistem Informasi",
+    matkul: "Basis Data",
+    nilai: 65,
+    tampilkanStatus: function () {
+      return `${this.nama} (${this.nim}) - ${this.jurusan}, Matkul: ${this.matkul}, Nilai: ${this.nilai} → ${
+        this.nilai >= 70 ? "LULUS" : "TIDAK LULUS"
+      }`;
+    }
+  },
+
+  mahasantri3: {
+    nama: "Citra",
+    nim: "103",
+    jurusan: "Teknik Komputer",
+    matkul: "Jaringan",
+    nilai: 75,
+    tampilkanStatus: function () {
+      return `${this.nama} (${this.nim}) - ${this.jurusan}, Matkul: ${this.matkul}, Nilai: ${this.nilai} → ${
+        this.nilai >= 70 ? "LULUS" : "TIDAK LULUS"
+      }`;
+    }
+  }
+};
+
+// Menampilkan hasil dalam bentuk string
+console.log(Mahasantri.mahasantri1.tampilkanStatus());
+console.log(Mahasantri.mahasantri2.tampilkanStatus());
+console.log(Mahasantri.mahasantri3.tampilkanStatus());
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

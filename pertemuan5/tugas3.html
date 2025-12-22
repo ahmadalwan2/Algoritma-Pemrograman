@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas ke 3</title>
+    <script>
+        const correct = "Admin"
+        let password;
+
+        do {
+            password = prompt("Masukkan Password:");
+            if (password === null) {
+                alert("Dibatalkan.");
+                break;
+            }
+            if (password !== correct) {
+                alert("Password Salah, Harap Coba Lagi.");
+            }
+        }   while (password !== correct);
+
+            if (password === correct){
+            alert("Password Benar, Silahkan Masuk!");
+            }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

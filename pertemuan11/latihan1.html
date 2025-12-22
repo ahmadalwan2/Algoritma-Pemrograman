@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 1</title>
+    <script>
+
+        const cekCuaca = (status) => {
+            return new Promise((berhasil, gagal) => {
+            if (status === "cerah") {
+                berhasil("Hari ini cerah");
+            } else if (status === "hujan") {
+                berhasil("Hari ini hujan");
+            } else {
+                gagal("Cuaca tidak ada di Indonesia");
+            }
+        });
+        };
+       
+        // const main = () => {
+        //     cekCuaca("hujan")
+        //     .then((hasil) => {
+        //         console.log(hasil);
+        //     })
+        //     .catch((error) => {
+        //         console.log(gagal);
+        //     })
+        // };
+
+        const main = async () => {
+            try {
+                console.log(await cekCuaca("apalah"));
+            } catch(error) {
+                console.log(error);
+            }
+        };
+
+        main();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

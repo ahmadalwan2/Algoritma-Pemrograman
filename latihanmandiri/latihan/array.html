@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+    <script>
+
+        // 1. contoh memanggil array tanpa variabel
+
+        // const arraySaya = new  Array()
+        // arraySaya[0] = "i"
+        // arraySaya[1] = "love"
+        // arraySaya[2] = "you"
+
+        // console.log(arraySaya);
+        
+        const arrayFruit = ['mangga', 'pisang', 'manggis', 'pepaya', 'apel']
+
+        const pisang = arrayFruit.includes('pisang')
+        const posisiPisang = arrayFruit.indexOf('pisang')
+
+        if (pisang) {
+            console.log(
+                `buah pisang ada di dalam arrayFruit, posisinya di index ke - ${posisiPisang}`
+            )
+        } else {
+            console.log('saya tidak tahu posisinya dimana') 
+        }
+    </script>
+</head>   
+<body>
+    
+</body>
+</html>

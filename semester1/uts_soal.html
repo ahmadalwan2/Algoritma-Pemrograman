@@ -1,0 +1,54 @@
+
+/**
+ * TODO 1: Buat object `nasabah` dengan properti:
+ * - name
+ * - saldo
+ * - deposit: function untuk menambah saldo
+ * - withdraw: function untuk mengurangi saldo (jika saldo cukup)
+ **/
+    
+
+const nasabah = {
+  name:"haikal",
+  saldo: 100000,
+  deposit: function (jumlah) {
+    // TODO 2: Tambahkan logika untuk menambah saldo
+    this.saldo += jumlah;
+    console.log(`${this.name} : Rp${this.saldo}`);
+  },
+  withdraw: function (jumlah) {
+    // TODO 3: Tambahkan logika untuk mengurangi saldo, 
+    // jika saldo tidak cukup tampilkan pesan "Saldo tidak cukup"
+  },
+};
+
+
+/**
+ * TODO 4: Buat object `bank` yang memiliki method `transfer`
+ * Transfer menerima parameter (pengirim, penerima, jumlah)
+ * - Kurangi saldo pengirim sesuai jumlah
+ * - Tambahkan saldo penerima sesuai jumlah
+ * - Jika saldo pengirim tidak cukup, tampilkan pesan "Transfer gagal"
+ **/
+
+const bank = {
+  transfer: function(pengirim, penerima, jumlah) {
+    // isi logika transfer
+  }
+};
+
+
+/**
+ * TODO 5: Buat object `nasabah2` dengan properti sama seperti `nasabah`
+ **/
+
+
+/**
+ * TODO 6: Lakukan simulasi:
+ * - tampilkan saldo awal semua nasabah
+ * - nasabah melakukan deposit
+ * - nasabah melakukan withdraw
+ * - lakukan transfer antar nasabah
+ * - tampilkan saldo akhir semua nasabah
+ **/
+nasabah.deposit(200);

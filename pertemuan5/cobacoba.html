@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Contoh Input Password (Browser)</title>
+</head>
+<body>
+  <script>
+    const correct = 'admin';
+    let password;
+
+    do {
+      password = prompt('Masukkan password:');
+      if (password === null) {
+        alert('Dibatalkan.');
+        break;
+      }
+      if (password !== correct) {
+        alert('Password salah, coba lagi.');
+      }
+    } while (password !== correct);
+
+    if (password === correct) {
+      alert('Password benar. Selamat datang!');
+    }
+  </script>
+</body>
+</html>

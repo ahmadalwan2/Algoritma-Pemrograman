@@ -1,0 +1,29 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Destructing Array</title>
+        <script>
+
+            const arrValue = ["satu", "dua", "tiga"];
+            const [a, b, c] = arrValue; // Jika b di skip maka akan error hasilnya
+            console.log(a);
+            console.log(b);
+            console.log(c);
+            
+            let x = 1;
+            let y = 2;
+            console.log(`Nilai x = ${x}`);
+            console.log(`Nilai y = ${y}`);
+            
+            [x, y] = [y, x];
+            console.log(`Nilai x = ${x}`);
+            console.log(`Nilai y = ${y}`);
+            
+        </script>
+    </head>
+    <body>
+        
+    </body>
+    </html>
