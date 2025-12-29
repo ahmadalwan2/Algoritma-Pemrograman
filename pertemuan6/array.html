@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+    <script>
+        let fruits = ["Apel", "Anggur", "Belimbing", "Cerry", "Durian"];
+        
+        fruits.pop()
+        // fungsinya untuk menghapus 1 elemen terakhir
+
+        fruits.push("Jambu");
+        // fungsinya untuk menambah elemen/text baru ke array tanpa menambahkan dalam baris
+
+        fruits.shift();
+        // fungsinya untuk menghapus 1 elemen pertama 
+
+        fruits.unshift("Kurma");
+        // fungsinya untuk menambahkan elemen baru diawal
+
+        fruits.splice(2, 2);
+        // fusngsinya untuk menghapus indeks ke-2 sebanyak 2 elemen (2 yang pertama itu maksudnya jumlah indeks keberapa, sedangkan yang ke 2 itu adalah total elemen yang ingin dihapus)
+
+        fruits.splice(2,2, "Apel Hijau")
+        // mengganti elemen terakhir, tanpa menambahkan
+
+        for (let i = 0; i < fruits.length; i++) {
+        console.log(fruits[i]);
+        }
+
+
+    </script>
+</head>
+<body></body>
+</html>
